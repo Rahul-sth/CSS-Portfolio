@@ -10,6 +10,8 @@ body {
   height: 100%;
   scroll-behavior: smooth;
 }
+
+/*Home page*/
 .main-container {
   height: 100vh;
   display: flex;
@@ -112,6 +114,8 @@ button:hover {
 .button {
   padding: 15px 250px;
 }
+
+/*About Page*/
 .about-section {
   display: flex;
   overflow: hidden;
@@ -170,6 +174,8 @@ button:hover {
   cursor:default;
   transform: translate(-5px);
 }
+
+/*Portfolio page*/
 .portfolio-section{
   height: 100vh;
   background-color:lightgreen ;
@@ -262,6 +268,8 @@ button:hover {
     font-weight: bold;
     transition: .3s;
 }
+
+/*Contact page*/
 .contact-section{
     height:100vh;
     display:flex;
@@ -328,7 +336,6 @@ button:hover {
 }
 
 /* Form Section */
-
 .form-section{
     flex:1;
     display:flex;
