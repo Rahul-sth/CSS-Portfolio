@@ -212,7 +212,7 @@ button:hover {
 }
 
 .portfolio-card:hover {
-    transform: translateY(-7px);
+    transform: translateY(-6px);
 }
 
 .portfolio-image {
@@ -391,11 +391,13 @@ button:hover {
 .form-section button:hover{
     background:rgb(114, 187, 114);
 }
+
+/* Footer Section*/
 .footer{
   height: 50px;
   display: flex;
   padding: 10px;
-  background-color: aqua;
+  background-color: rgb(117, 172, 172);
   justify-content: space-between;
   align-items: center;
   width: 100%;
